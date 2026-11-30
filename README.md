@@ -1,5 +1,4 @@
 
-[Apiruk Butrdee](profile.md)
 
 # Risk Avoidance
 
