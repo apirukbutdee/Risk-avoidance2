@@ -15,13 +15,13 @@ Apiruk Butrdee
 
 ## 2. ตัวอย่าง (Example)
 
-![Risk Avoidance Example](ใส่ลิงก์รูปภาพตรงนี้)
+<img width="1000" height="667" alt="image" src="https://github.com/user-attachments/assets/d754c554-ccdd-4221-93be-07c293ff27a3" />
+
 
 โรงงานแห่งหนึ่งตัดสินใจไม่เชื่อมต่อระบบควบคุมเครื่องจักรเข้ากับอินเทอร์เน็ต เนื่องจากอาจทำให้บุคคลภายนอกเข้าถึงระบบและแก้ไขข้อมูลการผลิตได้ ซึ่งอาจก่อให้เกิดความเสียหายต่อสินค้าและกระบวนการผลิต
 
 ดังนั้น โรงงานจึงเลือกไม่เชื่อมต่อระบบกับอินเทอร์เน็ต เพื่อหลีกเลี่ยงความเสี่ยงดังกล่าว
 
 ## แหล่งอ้างอิง
-
-- CISSP Glossary
-- NIST Glossary
+- [CISSP Glossary](https://www.cissp.com/)
+- [NIST Glossary](https://csrc.nist.gov/glossary)
