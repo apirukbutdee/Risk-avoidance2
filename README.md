@@ -23,5 +23,5 @@ Apiruk Butrdee
 ดังนั้น โรงงานจึงเลือกไม่เชื่อมต่อระบบกับอินเทอร์เน็ต เพื่อหลีกเลี่ยงความเสี่ยงดังกล่าว
 
 ## แหล่งอ้างอิง
- [CISSP Glossary](https://www.isc2.org/certifications/cissp/cissp-student-glossary#r)
+- [CISSP Glossary](https://www.isc2.org/certifications/cissp/cissp-student-glossary#r)
 - [NIST Glossary](https://csrc.nist.gov/glossary)
