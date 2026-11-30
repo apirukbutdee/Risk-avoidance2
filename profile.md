@@ -1,2 +1,1 @@
-apiruk butrdee
 hi school 
